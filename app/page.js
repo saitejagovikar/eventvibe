@@ -140,13 +140,14 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer id="contact" className="border-t border-gray-800 py-12 text-center bg-gray-950">
+      <footer id="contact" className="relative border-t border-gray-800 py-12 text-center bg-gray-950">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-2xl font-black bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent mb-4 font-logo uppercase tracking-tight">EventVibe 🎉</h2>
           <div className="flex flex-col sm:flex-row justify-center gap-4 sm:gap-8 mb-6 text-gray-400 text-sm">
             <p className="hover:text-white transition-colors cursor-pointer">📞 +91 98765 43210</p>
             <p className="hover:text-white transition-colors cursor-pointer">📧 hello@eventvibe.in</p>
           </div>
+          <Link href="/admin" target="_blank" rel="noopener noreferrer" className="absolute top-4 right-6 text-base font-semibold text-blue-400 hover:text-blue-300 transition-colors">⚙️ Admin Panel</Link>
           <p className="text-xs text-gray-600">© 2025 EventVibe. All rights reserved.</p>
         </div>
       </footer>
