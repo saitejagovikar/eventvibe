@@ -34,7 +34,7 @@ export default function Home() {
       date: "April 5, 2025",
       location: "Hyderabad",
       price: "₹999",
-      image: "/dj.png ",       // 👈 put your image in /public/neon.jpg
+      image: "/dj.png",       // 👈 put your image in /public/neon.jpg
       badgeColor: "bg-green-500",
       gradient: "from-cyan-400 to-green-400"
     },
