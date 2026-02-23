@@ -1,5 +1,10 @@
 import Link from 'next/link';
 
+export const metadata = {
+    title: 'Admin Dashboard | EventVibe',
+    description: 'EventVibe admin panel — manage events, bookings, and revenue.',
+};
+
 export default function Admin() {
     const bookings = [
         { id: "#RB-1045", name: "Rahul Sharma", email: "rahul@example.com", event: "Rang Barse 2025", tickets: 2, type: "VIP", amount: "₹1,998", status: "Confirmed" },
